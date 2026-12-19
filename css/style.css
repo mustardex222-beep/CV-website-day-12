@@ -1,0 +1,38 @@
+body {
+ background-color: #f4f7fb;
+}
+
+h1, h2, h3 {
+  font-family: "Segoe UI", sans-serif;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #0b2a6b;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.card {
+ background-color: white;
+}
+
+#main-title {
+ text-transform: uppercase;
+ background-color: #334155;
+}
+
+nav a {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  color: #1f2937;
+  text-decoration: none;
+  font-weight: 500;
+  border-radius: 6px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+nav a:hover {
+  background-color: #f3f4f6;
+  color: #111827;
+}
+
+
